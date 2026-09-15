@@ -1,0 +1,75 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  max-width: 32rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.field label {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.field input,
+.field textarea {
+  background: var(--ink-800);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.7rem 0.9rem;
+  color: var(--paper-100);
+  font-size: 0.96rem;
+}
+
+.field input:focus-visible,
+.field textarea:focus-visible {
+  border-color: var(--amber-400);
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: var(--text-faint);
+}
+
+.submit {
+  align-self: flex-start;
+  border: 1px solid var(--amber-500);
+  background: var(--amber-500);
+  color: var(--ink-950);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-sm);
+}
+
+.submit:hover,
+.submit:focus-visible {
+  background: var(--amber-400);
+}
+
+.submit:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.feedback {
+  border-radius: var(--radius-sm);
+  padding: var(--space-3) var(--space-4);
+  font-size: 0.9rem;
+}
+
+.feedbackSuccess {
+  border: 1px solid var(--teal-500);
+  background: rgba(95, 168, 160, 0.1);
+  color: var(--teal-300);
+}
+
+.feedbackError {
+  border: 1px solid var(--amber-600);
+  background: rgba(201, 138, 62, 0.1);
+  color: var(--amber-300);
+}

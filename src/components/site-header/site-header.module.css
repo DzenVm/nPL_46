@@ -1,0 +1,139 @@
+.bar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  backdrop-filter: blur(10px);
+  background: rgba(10, 15, 18, 0.78);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-block: var(--space-3);
+}
+
+.mark {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.mark strong {
+  color: var(--amber-300);
+  font-weight: 500;
+}
+
+.nav {
+  display: none;
+}
+
+.navList {
+  display: flex;
+  gap: var(--space-5);
+  font-size: 0.94rem;
+}
+
+.navList a {
+  color: var(--text-muted);
+  transition: color 0.15s var(--ease-out);
+  position: relative;
+  padding-block: 0.2rem;
+}
+
+.navList a:hover,
+.navList a:focus-visible {
+  color: var(--paper-100);
+}
+
+.navList a[aria-current="page"] {
+  color: var(--paper-100);
+}
+
+.navList a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -0.35rem;
+  height: 2px;
+  background: var(--amber-400);
+  border-radius: 2px;
+}
+
+.cta {
+  display: none;
+}
+
+.ctaButton {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 1rem;
+  font-size: 0.88rem;
+  color: var(--paper-100);
+  transition: border-color 0.15s var(--ease-out), background 0.15s var(--ease-out);
+}
+
+.ctaButton:hover,
+.ctaButton:focus-visible {
+  border-color: var(--amber-400);
+  background: rgba(217, 172, 82, 0.08);
+}
+
+.mobileMenu {
+  display: block;
+}
+
+.mobileMenu summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.8rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.mobileMenu summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobileMenu[open] summary {
+  color: var(--paper-100);
+  border-color: var(--amber-400);
+}
+
+.mobilePanel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  background: var(--ink-900);
+  border-bottom: 1px solid var(--line-soft);
+  padding: var(--space-4) 1.25rem var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.mobilePanel a {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.mobilePanel a[aria-current="page"] {
+  color: var(--amber-300);
+}
+
+@media (min-width: 56rem) {
+  .nav { display: block; }
+  .cta { display: block; }
+  .mobileMenu { display: none; }
+}
