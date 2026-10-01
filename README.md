@@ -41,10 +41,11 @@ skrzynki, a skrypt Google Ads/gtag w ogóle się nie ładuje.
 
 ## Domena
 
-Docelowa domena jeszcze nie jest przypisana. Cała strona odwołuje się do
-jednej stałej — `PLACEHOLDER_DOMAIN` w `src/lib/site-config.ts` — więc po
-otrzymaniu właściwej domeny wystarczy podmienić tę jedną wartość (trafia
-do metadanych, `sitemap.ts`, `robots.ts`, danych strukturalnych i stopki).
+Docelową domeną jest `kalujad.biz`. Cała strona odwołuje się do
+jednej stałej — `PLACEHOLDER_DOMAIN` w `src/lib/site-config.ts` — która
+zasila metadane, `sitemap.ts`, `robots.ts`, dane strukturalne i stopkę.
+Przypisz domenę do projektu hostingowego i skonfiguruj rekordy DNS przed
+publikacją.
 
 ## Uruchomienie lokalne
 
@@ -70,5 +71,5 @@ Polsce.
 1. Zaimportuj repozytorium w [Vercel](https://vercel.com/new).
 2. Ustaw zmienne środowiskowe z `.env.example` (opcjonalnie) w ustawieniach
    projektu.
-3. Wdróż. Po przypisaniu domeny docelowej zaktualizuj
-   `PLACEHOLDER_DOMAIN` w `src/lib/site-config.ts` i wykonaj kolejny deploy.
+3. Dodaj `kalujad.biz` w ustawieniach domen projektu hostingowego i skonfiguruj
+   wskazane tam rekordy DNS. Następnie wykonaj deploy.

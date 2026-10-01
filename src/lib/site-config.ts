@@ -1,7 +1,6 @@
-// Domen docelowa nie jest jeszcze przypisana do projektu — do podmiany w jednym miejscu,
-// gdy tylko rejestracja zostanie potwierdzona. Wszystkie odwołania do adresu strony
+// Domena docelowa strony. Wszystkie odwołania do adresu strony
 // (metadane, sitemap, robots.txt, dane strukturalne, stopka) mają czerpać wyłącznie stąd.
-export const PLACEHOLDER_DOMAIN = "twoja-domena.pl";
+export const PLACEHOLDER_DOMAIN = "kalujad.biz";
 export const SITE_URL = `https://${PLACEHOLDER_DOMAIN}`;
 
 export const siteConfig = {
