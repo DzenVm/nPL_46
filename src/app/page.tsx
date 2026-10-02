@@ -28,7 +28,7 @@ const MECHANICS = [
   },
   {
     icon: IconTechTree,
-    art: null,
+    art: "/generated/mechanika-rozwoj.svg",
     title: "Drzewo rozwoju",
     text: "Cztery gałęzie badań — rolnictwo, budownictwo obronne, dyplomacja i nauka — rozwijają się niezależnie od siebie. Wybór, w którą inwestować najpierw, zawęża opcje na kolejne dekady, więc warto go podejmować świadomie, nie przypadkiem.",
   },
@@ -52,7 +52,7 @@ const MECHANICS = [
   },
   {
     icon: IconSteadyPace,
-    art: null,
+    art: "/generated/mechanika-tempo.svg",
     title: "Tempo bez presji",
     text: "Nie ma limitu czasu na turę i nie ma kar za przerwę w graniu. Gra czeka dokładnie w tym punkcie, w którym ją zostawiłeś — czy to po dwóch minutach, czy po dwóch tygodniach.",
   },
