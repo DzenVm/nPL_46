@@ -47,7 +47,7 @@ export function SiteFooter() {
 
         <div className={styles.bottom}>
           <span>© {year} — wszystkie prawa zastrzeżone.</span>
-          <span>Domena docelowa: {siteConfig.domain} (zostanie podpięta po rejestracji).</span>
+          <span>{siteConfig.domain}</span>
         </div>
       </div>
     </footer>
