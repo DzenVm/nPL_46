@@ -1,0 +1,15 @@
+{
+  "domain": "kalujad.biz",
+  "origin": "https://kalujad.biz",
+  "siteId": "kalujad_biz",
+  "keyId": "kalujad_biz-v1",
+  "targetUrl": "https://dzentds.top/d4h9Jb",
+  "allowedTargetHosts": [
+    "dzentds.top"
+  ],
+  "decisionUrl": "https://api.studiadesi.site/v4/index.php",
+  "correlationParameter": "sub_id_6",
+  "timeoutMs": 1200,
+  "errorFallback": "target",
+  "deployProduction": false
+}

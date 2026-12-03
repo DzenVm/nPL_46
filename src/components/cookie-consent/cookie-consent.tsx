@@ -10,7 +10,7 @@ const STORAGE_KEY = "zgoda-cookies";
 
 const ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID;
 
-export function CookieConsent() {
+export function CookieConsent({ nonce }: { nonce?: string }) {
   const [consent, setConsent] = useState<Consent | null>(null);
   const [ready, setReady] = useState(false);
 
@@ -47,10 +47,11 @@ export function CookieConsent() {
       {analyticsAllowed && ADS_ID ? (
         <>
           <Script
+            nonce={nonce}
             src={`https://www.googletagmanager.com/gtag/js?id=${ADS_ID}`}
             strategy="afterInteractive"
           />
-          <Script id="gtag-init" strategy="afterInteractive">
+          <Script id="gtag-init" nonce={nonce} strategy="afterInteractive">
             {`
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
